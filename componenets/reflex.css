@@ -1,0 +1,90 @@
+.reflex-page {
+    min-height: calc(100vh - 56px);
+    padding: 1px 15px;
+    background: #f8f9fa;
+}
+
+.game-container {
+    width: min(100%, 675px);
+    min-height: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.game-container h1 {
+    font-size: 36px;
+    color: #252d3b;
+    margin: 0 0 42px;
+}
+
+.target {
+    display: block;
+    width: 385px;
+    height: 385px;
+    max-width: 80vw;
+    max-height: 80vw;
+    flex: 0 0 auto;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #cbd6e4;
+    margin-top: 48px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.target.waiting {
+    background: #cbd6e4;
+}
+
+.target.ready {
+    background: #38b76b;
+}
+
+.target.success {
+    background: #8bd6a4;
+}
+
+.target.idle {
+    background: #cbd6e4;
+}
+
+.target.early {
+    background: #e57373;
+}
+
+.target:focus-visible {
+    outline: 3px solid #202b40;
+    outline-offset: 4px;
+}
+
+.game-container .message {
+    min-height: 24px;
+    font-size: 18px;
+    color: #555;
+    margin-top: 20px;
+}
+
+.game-container .score {
+    font-size: 36px;
+    margin-top: auto;
+    padding-bottom: 8px;
+    color: black;
+}
+
+@media (max-width: 500px) {
+    .game-container {
+        min-height: 600px;
+    }
+
+    .game-container h1 {
+        font-size: 28px;
+    }
+}
