@@ -60,6 +60,10 @@
     background: #e57373;
 }
 
+.target.timeout {
+    background: #e57373;
+}
+
 .target:focus-visible {
     outline: 3px solid #202b40;
     outline-offset: 4px;
