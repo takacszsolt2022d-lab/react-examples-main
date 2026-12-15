@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Container, Nav, Navbar, NavDropdown } from "react-bootstrap";
 import { BrowserRouter, Link, Route, Routes, useParams } from "react-router-dom";
 import ReflexGame from "../componenets/reflexgame.jsx";
+import { Classifier } from "../componenets/classifier.jsx";
 
 import "./App.css";
 
@@ -68,6 +69,9 @@ function App() {
                             <Nav.Link as={Link} to="/reflexgame">
                                 Reflex Game
                             </Nav.Link>
+                            <Nav.Link as={Link} to="/classifier">
+                                Classifier
+                            </Nav.Link>
                         </Nav>
                     </Navbar.Collapse>
                 </Container>
@@ -78,6 +82,7 @@ function App() {
                 <Route path="/useMemo" element={<UseMemoExample />} />
                 <Route path="/customer/:name" element={<Customer />} />
                 <Route path="/reflexgame" element={<ReflexGame />} />
+                <Route path="/classifier" element={<Classifier />} />
             </Routes>
         </BrowserRouter>
     );
